@@ -1,0 +1,22 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ParaBank Known Defects Suite"
+       parallel="none"
+       verbose="1">
+
+    <test name="Application Defect Reproduction">
+
+        <groups>
+            <run>
+                <include name="known-defect"/>
+            </run>
+        </groups>
+
+        <packages>
+            <package name="com.parabank.tests.ui"/>
+        </packages>
+
+    </test>
+
+</suite>

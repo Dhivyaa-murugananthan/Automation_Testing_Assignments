@@ -1,0 +1,12 @@
+target/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.class
+.env
+.env.*
+*.log
+!docs/evidence/**/*.log
+test-output/
